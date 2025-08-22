@@ -1,0 +1,19 @@
+{
+    "data_dir": "data",
+    "model_dir": "data/models",
+    "log_dir": "logs",
+    "ui": {
+        "theme": "default",
+        "font_size": 12,
+        "window_size": [
+            800,
+            600
+        ]
+    },
+    "training": {
+        "default_epochs": 1000,
+        "default_learning_rate": 0.001,
+        "default_batch_size": 32
+    },
+    "recent_files": []
+}
